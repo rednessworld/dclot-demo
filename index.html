@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>D'CLOT — Tapas & Vermut | El Clot, Barcelona</title>
+  <meta name="description" content="D'CLOT, tu vermutería de referencia en el barrio del Clot. Tapas de mercado, vermut artesanal y buena compañía. Reserva tu mesa en Barcelona.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav-wrapper" id="nav">
+    <nav class="nav-inner">
+      <a href="#inicio" class="nav-logo" aria-label="D'CLOT">
+        <img src="images/logo1.png" alt="D'CLOT">
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#inicio"   data-i18n="nav.home">Inicio</a></li>
+        <li><a href="#nosotros" data-i18n="nav.about">Nosotros</a></li>
+        <li><a href="#carta"    data-i18n="nav.menu">Carta</a></li>
+        <li><a href="#galeria"  data-i18n="nav.gallery">Galería</a></li>
+        <li><a href="#reservas" data-i18n="nav.reservations">Reservas</a></li>
+        <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
+        <li class="nav-cta"><a href="#reservas" data-i18n="nav.book">Reservar Mesa</a></li>
+      </ul>
+      <div class="lang-switcher" role="group" aria-label="Language / Idioma">
+        <button class="lang-btn" data-lang="cat" aria-pressed="false">CAT</button>
+        <span class="lang-sep" aria-hidden="true">|</span>
+        <button class="lang-btn active" data-lang="es" aria-pressed="true">ES</button>
+        <span class="lang-sep" aria-hidden="true">|</span>
+        <button class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio" aria-label="Presentación">
+      <div class="hero-bg">
+        <img src="images/hero.jpg" alt="Ambient interior de D'CLOT vermuteria al Clot" class="hero-img">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-label">Tapas · Vermut · El Clot · Barcelona</p>
+        <img src="images/logo1.png" alt="D'CLOT" class="hero-logo">
+        <p class="hero-tagline" data-i18n-html="hero.tagline">El sabor del barrio,<br>en cada bocado.</p>
+        <div class="hero-actions">
+          <a href="#carta"    class="btn btn--outline" data-i18n="hero.cta1">Ver la Carta</a>
+          <a href="#reservas" class="btn btn--primary"  data-i18n="nav.book">Reservar Mesa</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="about" id="nosotros">
+      <div class="about-inner container">
+        <div class="about-text fade-in">
+          <span class="section-label" data-i18n="about.label">Nuestra Historia</span>
+          <h2 class="about-heading" data-i18n-html="about.heading">Un rincón auténtico<br><em>en el corazón del Clot</em></h2>
+          <p data-i18n="about.p1">D'CLOT nació del amor por el ritual del vermut, esa tradición mediterránea que reúne a las personas alrededor de una buena mesa. En el corazón del barrio del Clot, hemos creado un espacio donde la cocina de mercado se encuentra con la hospitalidad de siempre.</p>
+          <p data-i18n="about.p2">Cada tapa refleja nuestra filosofía: producto de temporada, recetas honestas y presentaciones que respetan la tradición sin temerle a la modernidad. Bienvenido a tu bar de siempre.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">2019</span>
+              <span class="stat-label" data-i18n="about.stat1">Fundados</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">100%</span>
+              <span class="stat-label" data-i18n="about.stat2">Producto local</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">+40</span>
+              <span class="stat-label" data-i18n="about.stat3">Vermuts y vinos</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-collage fade-in">
+          <img src="images/exterior.png"   alt="Exterior de D'CLOT, Carrer de Rogent" class="collage-photo" loading="lazy">
+          <img src="images/exterior3.png"  alt="Façana del restaurant D'CLOT"          class="collage-photo" loading="lazy">
+          <img src="images/exterior4.png"  alt="Terrassa exterior de D'CLOT"           class="collage-photo" loading="lazy">
+          <img src="images/exterior 2.png" alt="Interior de D'CLOT"                    class="collage-photo" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- CARTA -->
+    <section class="menu" id="carta">
+      <div class="menu-header container fade-in">
+        <span class="section-label" data-i18n="menu.label">La Carta</span>
+        <h2 data-i18n-html="menu.heading">Nuestras <em>Especialidades</em></h2>
+        <p class="menu-subtitle" data-i18n="menu.subtitle">Producto de calidad, sabores auténticos y el mejor vermut del Clot. Bienvenido a D'CLOT.</p>
+      </div>
+
+      <!-- TAPES -->
+      <div class="menu-category container fade-in">
+        <h3 class="menu-cat-title" data-i18n="menu.tapes">Tapes</h3>
+        <ul class="menu-list">
+          <li><span class="item-name">Xips Corominas</span><span class="item-dots"></span><span class="item-price">2€</span></li>
+          <li><span class="item-name">Olives</span><span class="item-dots"></span><span class="item-price">4€</span></li>
+          <li><span class="item-name">Anxoves Cantàbric 00</span><span class="item-dots"></span><span class="item-price">9€</span></li>
+          <li><span class="item-name">Seitons en Vinagre</span><span class="item-dots"></span><span class="item-price">8€</span></li>
+          <li><span class="item-name">Sardinetes</span><span class="item-dots"></span><span class="item-price">5€</span></li>
+          <li><span class="item-name">Barreja de Conserves</span><span class="item-dots"></span><span class="item-price">6.50€</span></li>
+          <li><span class="item-name">Formatge en Oli</span><span class="item-dots"></span><span class="item-price">9€</span></li>
+          <li><span class="item-name">Banderillas</span><span class="item-dots"></span><span class="item-price">2€</span></li>
+          <li><span class="item-name">Gilda</span><span class="item-dots"></span><span class="item-price">2€</span></li>
+        </ul>
+      </div>
+
+      <!-- COMBOS -->
+      <div class="menu-category container fade-in">
+        <h3 class="menu-cat-title" data-i18n="menu.combos">Nuestros Combos</h3>
+        <p class="menu-cat-desc" data-i18n="menu.comboDesc">Cada combo incluye 2 bebidas. Elige tu vermut y disfruta.</p>
+        <ul class="menu-list">
+          <li>
+            <span class="item-name">Vermut Clàssic</span><span class="item-dots"></span><span class="item-price">9€</span>
+            <span class="item-sub">Xips Corominas, Olives, Escopinyes</span>
+          </li>
+          <li>
+            <span class="item-name">Vermut D'Clot</span><span class="item-dots"></span><span class="item-price">11€</span>
+            <span class="item-sub">Xips Corominas, Olives, Barreja de Conserves</span>
+          </li>
+          <li>
+            <span class="item-name">Vermut Punxat</span><span class="item-dots"></span><span class="item-price">12€</span>
+            <span class="item-sub">Xips Corominas, Assortit de Banderillas</span>
+          </li>
+          <li>
+            <span class="item-name">Vermut Diumenge</span><span class="item-dots"></span><span class="item-price">13€</span>
+            <span class="item-sub">Xips Corominas, Olives, Escopinyes, Matrimoni</span>
+          </li>
+          <li>
+            <span class="item-name">Vermut D'Pagès</span><span class="item-dots"></span><span class="item-price">14€</span>
+            <span class="item-sub">Xips Corominas, Fuet, Formatge en Oli</span>
+          </li>
+          <li>
+            <span class="item-name">Vermut del Mar</span><span class="item-dots"></span><span class="item-price">15€</span>
+            <span class="item-sub">Xips Corominas, Olives, Navalles, Gambes</span>
+          </li>
+          <li>
+            <span class="item-name">Vermut Cantàbric</span><span class="item-dots"></span><span class="item-price">16€</span>
+            <span class="item-sub">Xips Corominas, Olives, Bonitol, Anxoves, Seitons</span>
+          </li>
+          <li>
+            <span class="item-name">Vermut Ibèric</span><span class="item-dots"></span><span class="item-price">19€</span>
+            <span class="item-sub">Xips Corominas, Assortit d'Embotits Ibèrics, Formatge, Pa amb Tomàquet</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- BEGUDES -->
+      <div class="menu-category container fade-in">
+        <h3 class="menu-cat-title" data-i18n="menu.begudes">Bebidas</h3>
+        <ul class="menu-list">
+          <li><span class="item-name">Vermut de la Casa</span><span class="item-dots"></span><span class="item-price">2€</span></li>
+          <li><span class="item-name">Copa de Vi o Cava</span><span class="item-dots"></span><span class="item-price">2.20€</span></li>
+          <li><span class="item-name">Cervesa</span><span class="item-dots"></span><span class="item-price">1.90€</span></li>
+          <li><span class="item-name">Refrescos i Sucs</span><span class="item-dots"></span><span class="item-price">1.90€</span></li>
+        </ul>
+      </div>
+
+      <div class="menu-footer container">
+        <p class="menu-note" data-i18n="menu.note">* Alérgenos a disposición del cliente. Precios con IVA incluido.</p>
+        <a href="#reservas" class="btn btn--primary" data-i18n="nav.book">Reservar Mesa</a>
+      </div>
+    </section>
+
+    <!-- VERMUT -->
+    <section class="vermut">
+      <div class="vermut-inner container">
+        <div class="vermut-text fade-in">
+          <span class="section-label" data-i18n="vermut.label">La Hora del Vermut</span>
+          <h2 data-i18n-html="vermut.heading">El ritual<br><em>de cada semana</em></h2>
+          <p data-i18n="vermut.body">Cada fin de semana, de sábado a domingo, de 12:00 a 15:00, D'CLOT se convierte en el lugar favorito del barrio. Vermut artesano, olives, anxoves i la millor companyia. Porque los fines de semana están hechos para disfrutarlos.</p>
+          <a href="tel:616047522" class="btn btn--outline" data-i18n="vermut.cta">Llama para Reservar</a>
+        </div>
+        <div class="vermut-collage fade-in">
+          <img src="images/food1.jpg" alt="Tapa de mercat a D'CLOT"        loading="lazy">
+          <img src="images/food2.jpg" alt="Copa de vermut artesanal"        loading="lazy">
+          <img src="images/food3.jpg" alt="Anxoves del Cantàbric"           loading="lazy">
+          <img src="images/food4.png" alt="Aperitius de vermut"             loading="lazy">
+          <img src="images/food5.png" alt="Selecció de conserves D'CLOT"   loading="lazy">
+          <img src="images/food6.png" alt="Ambient vermuteria D'CLOT"       loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="gallery" id="galeria">
+      <div class="gallery-header container fade-in">
+        <span class="section-label" data-i18n="gallery.label">El Espacio</span>
+        <h2 data-i18n-html="gallery.heading">Un lugar <em>para quedarse</em></h2>
+      </div>
+      <div class="gallery-scatter fade-in">
+        <img src="images/food7.png"  alt="Tapa del dia a D'CLOT"           loading="lazy">
+        <img src="images/food8.png"  alt="Conserves artesanals a D'CLOT"   loading="lazy">
+        <img src="images/food9.png"  alt="Copa de vermut artesanal"         loading="lazy">
+        <img src="images/food10.png" alt="Aperitius de vermut"              loading="lazy">
+        <img src="images/food11.png" alt="Ambient vermuteria D'CLOT"        loading="lazy">
+        <img src="images/food12.png" alt="Selecció de vermuts"              loading="lazy">
+        <img src="images/food13.jpg" alt="Plat de temporada a D'CLOT"      loading="lazy">
+        <img src="images/food14.png" alt="Detall de presentació a D'CLOT"  loading="lazy">
+      </div>
+    </section>
+
+    <!-- RESERVAS -->
+    <section class="reservas" id="reservas">
+      <div class="reservas-center container fade-in">
+        <span class="section-label" data-i18n="res.label">Reservas</span>
+        <h2 data-i18n-html="res.heading">Reserva<br><em>tu mesa</em></h2>
+        <p data-i18n="res.body">Para reservar tu mesa, llámanos directamente. Estaremos encantados de atenderte.</p>
+        <a href="tel:616047522" class="phone-cta" aria-label="Llamar para reservar">616 047 522</a>
+        <p class="reservas-sub" data-i18n="res.sub">También puedes encontrarnos en TheFork.</p>
+        <a href="https://www.thefork.es" class="btn btn--outline" target="_blank" rel="noopener noreferrer" data-i18n="res.thefork">Reservar en TheFork</a>
+      </div>
+    </section>
+
+    <!-- UBICACIÓN -->
+    <section class="location" id="contacto">
+      <div class="location-split">
+        <div class="location-info fade-in">
+          <span class="section-label" data-i18n="loc.label">Encuéntranos</span>
+          <h2 data-i18n-html="loc.heading">Dónde <em>estamos</em></h2>
+          <div class="location-items">
+            <div class="location-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <strong data-i18n="loc.addr">Dirección</strong>
+                <p>Carrer de Rogent, 52<br>08026 Barcelona — El Clot</p>
+              </div>
+            </div>
+            <div class="location-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div>
+                <strong data-i18n="loc.hours">Horario</strong>
+                <table class="hours">
+                  <tr>
+                    <td data-i18n="days.mon">Lunes</td>
+                    <td>9:00 – 15:00</td>
+                  </tr>
+                  <tr class="hours-double">
+                    <td data-i18n="days.tueFri">Mar — Vie</td>
+                    <td>
+                      9:00 – 15:00
+                      <span class="hours-shift">18:00 – 22:00</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="days.satSun">Sáb — Dom</td>
+                    <td>12:00 – 15:00</td>
+                  </tr>
+                </table>
+              </div>
+            </div>
+            <div class="location-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.93v2z"/></svg>
+              <div>
+                <strong data-i18n="loc.phone">Teléfono</strong>
+                <p><a href="tel:616047522">616 047 522</a></p>
+              </div>
+            </div>
+          </div>
+          <div class="location-social">
+            <a href="https://www.instagram.com/vermuteriadclot/" target="_blank" rel="noopener noreferrer" aria-label="D'CLOT a Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.facebook.com/vermuteriadclot/" target="_blank" rel="noopener noreferrer" aria-label="D'CLOT a Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="location-map">
+          <iframe
+            src="https://maps.google.com/maps?q=41.4095427,2.1842676&output=embed&z=17"
+            width="100%" height="100%" style="border:0;"
+            allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Mapa de D'CLOT, Carrer de Rogent 52, Barcelona">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="images/logo1.png" alt="D'CLOT" class="footer-logo">
+          <p>Tapas &amp; Vermut<br>El Clot, Barcelona</p>
+        </div>
+        <nav aria-label="Peu de pàgina">
+          <ul role="list">
+            <li><a href="#inicio"   data-i18n="nav.home">Inicio</a></li>
+            <li><a href="#nosotros" data-i18n="nav.about">Nosotros</a></li>
+            <li><a href="#carta"    data-i18n="nav.menu">Carta</a></li>
+            <li><a href="#galeria"  data-i18n="nav.gallery">Galería</a></li>
+            <li><a href="#reservas" data-i18n="nav.reservations">Reservas</a></li>
+            <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="footer-contact">
+          <p>Carrer de Rogent, 52<br>08026 Barcelona</p>
+          <a href="tel:616047522">616 047 522</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n-html="footer.copyright">&copy; 2026 D'CLOT. Todos los derechos reservados.</p>
+        <p data-i18n-html="footer.made">Hecho con <span aria-label="amor">♥</span> en Barcelona</p>
+      </div>
+    </div>
+  </footer>
+
+
+<script src="js/main.js"></script>
+</body>
+</html>
